@@ -140,3 +140,39 @@ ESP32, Evil Twin, WiFi Hacking, Deauthentication, Captive Portal, HTML, CSS, Jav
 ```
 
 ---
+
+---
+
+## Serigne Lam: NOTES FOR CSN150
+
+### Equipment Used
+- Windows computer
+- ESP32 virtual board (Wokwi)
+
+### Tools Used
+- GitHub
+- Wokwi Simulator
+- Arduino programming language (C++)
+- ChatGPT
+- Microsoft Edge
+
+### Steps I Followed
+1. Opened the GitHub repository provided by my professor.
+2. Created a fork using my GitHub account.
+3. Opened the original project files.
+4. Updated the README documentation.
+5. Next step: create and test a controlled ESP32 simulation.
+
+### Problems / Solutions
+I initially opened the source code instead of the README file.
+I solved this problem by selecting README.md and opening the editor.
+
+### Final Report
+The purpose of this project is to understand how Evil Twin Wi-Fi attacks work and how they can affect network security. This project also helps me understand the importance of verifying wireless networks before connecting to them.
+
+The GitHub setup is complete. Simulation testing and screenshots are still pending. No real user credentials will be collected.
+
+### Screenshots
+To be added after testing.
+
+
